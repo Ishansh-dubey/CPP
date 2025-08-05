@@ -1,0 +1,7 @@
+#include <iostream>  //iostream is a library
+using namespace std; //using namespace std; is a directive that brings all the names (like classes, functions, and objects) from the std namespace into the current scope.
+int main() //int is a datatype for number and main() serves as a entry point of program to execute
+{
+    cout << "Hello World!";  //cout is to print 
+    return 0; //return keyword is used to return the no. to int
+}
