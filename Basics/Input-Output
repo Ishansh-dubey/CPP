@@ -11,3 +11,24 @@ int main()
 
     return 0;
 }
+
+
+
+
+
+
+//TUF input output code
+#include<bits/stdc++.h>
+using namespace std;
+
+class Solution{
+    public:
+    // Function to take input and display output
+    void printNumber()
+{
+    int number;
+    
+    cin >> number; //Take input
+    cout << number;  //Print output
+}
+};
